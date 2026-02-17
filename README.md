@@ -1,1 +1,1 @@
-# indie-pharmacy
+Medicine
